@@ -325,7 +325,12 @@ Each point has a discussion in this repository. Reply there.
    freedom per adapter with only the inventory normalized. The
    recommendation is one shared comment grammar for languages without
    attributes, and native attributes or decorators where the language has
-   them.
+   them. The maintainer decided the syntax for TypeScript and JavaScript.
+   It is a line comment that is alone on its line:
+   `// shallguard:enforces REQ-X-001` or `// shallguard:verifies REQ-X-001`.
+   A comma separates several IDs. A decorator is not an anchor in these
+   languages, because a decorator cannot mark a function. The point stays
+   open for the other languages.
 3. **The `unknown` oracle class in a hard area**
    ([discussion 3](https://github.com/shallguard/spec/discussions/3)). A strict reading says
    that a hard area demands classified evidence. A pragmatic reading says

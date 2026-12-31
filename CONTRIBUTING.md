@@ -144,6 +144,10 @@ test suite of a repository and to verify that all language integrations
 implement compatible ShallGuard semantics. The
 [conformance suite](SPEC.md#9-conformance-suite-layout) is that way.
 
+There is one exception. The Rust implementation reads TypeScript and
+JavaScript with its own library `shallguard-ts`. A Rust application with a web
+interface can then check both languages without Node.js.
+
 ## Pull requests
 
 Keep each change focused. Explain the user problem that the change solves.
