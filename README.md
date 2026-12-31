@@ -18,7 +18,7 @@ and how people work together in every repository.
 | [WRITING_STYLE.md](WRITING_STYLE.md) | The mandatory writing rules, Simplified Technical English, for every document in every repository. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute to any ShallGuard repository. Each implementation adds its own rules for its language. |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | How people treat each other in the project. |
-| [skills/shallguard/SKILL.md](skills/shallguard/SKILL.md) | The skill for a coding agent. It is the same for every language. One file per language, for example [rust.md](skills/shallguard/rust.md), gives the command and the anchor syntax. |
+| [skills/shallguard/SKILL.md](skills/shallguard/SKILL.md) | The skill for a coding agent. It is the same for every language. One file per language, [rust.md](skills/shallguard/rust.md) or [typescript.md](skills/shallguard/typescript.md), gives the command and the anchor syntax. |
 
 The implementation repositories link to these documents instead of a copy,
 so that one change reaches every repository.

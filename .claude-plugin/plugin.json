@@ -1,6 +1,6 @@
 {
   "name": "shallguard",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "The ShallGuard skill for a coding agent: requirements first, honest evidence, and the traceability check as the gate. Works with every ShallGuard implementation.",
   "author": {
     "name": "ShallGuard",
